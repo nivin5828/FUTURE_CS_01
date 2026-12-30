@@ -16,7 +16,13 @@ assignments, reports and learning documentation.
 - Task 3: API Security Risk Analysis
 
 ## Progress
-- Task 1: In Progress
+- Task 1:
+   Environment: OWASP Juice Shop (Locally Hosted)
+   Platform: Docker Desktop
+   Tools: Nmap, Chrome DevTools
+   Activities: Security header analysis, port scanning, and vulnerability assessment.
+   Status: In Progress
+
 - Task 2: Pending
 - Task 3: Pending
 
